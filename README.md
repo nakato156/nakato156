@@ -38,7 +38,9 @@
 
 Imitator maps skeletal keypoint sequences into the embedding space of a frozen LLaMA model using a convolutional Transformer encoder and learned token queries.
 
-`val. loss ≈ 8.0 × 10⁻⁴` · `5-fold CV` · `LSA64 + LSP`
+`5-fold intra-signer CV` · `LSA64 + LSP (isolated signs)`
+
+Follow-up: **[Imitator-E1](https://github.com/nakato156/Imitator-E1)** predicts Gemma token IDs instead of LLaMA embeddings (ST-GCN encoder).
 
 </td>
 <td width="40%" align="center">
@@ -52,11 +54,11 @@ Imitator maps skeletal keypoint sequences into the embedding space of a frozen L
 
 **Learning Motion-Based Embeddings for Sign Language Retrieval**
 *Velasquez Borasino C.*
-Manuscript in preparation · Submission 2026
+Under review · 2026 · [code](https://github.com/nakato156/BiSignRetrieval)
 
 BiSignRetrieval learns motion and Spanish text representations for cosine-ranked sign lookup. Experiments on LSA64 separate unseen-signer retrieval from held-out text retrieval, with exploratory evaluation on Peruvian Sign Language data.
 
-`Top-5: 77.8%` · `Top-10: 88.0%` · `LSA64`
+`Success@1: 87.60 ± 1.71%` · `Success@5: 94.95 ± 0.09%` · `LSA64, unseen signers, 3 seeds`
 
 </td>
 <td width="40%" align="center">
@@ -115,8 +117,8 @@ Motion embeddings and Spanish text for sign language lookup.
 | Project | Hypothesis | Key Results |
 |---|---|---|
 | **[Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/BiSignRetrieval)** | Learned motion embeddings support cosine-ranked sign lookup under separate signer and text generalization protocols | LSA64, unseen signers: Success@1 87.60 ± 1.71% · Success@5 94.95 ± 0.09% (3 seeds) |
-| **[Imitator-E1](https://github.com/nakato156/Imitator-E1)** | An ST-GCN and RoPE Transformer with token queries can predict Gemma token IDs from sign keypoints | Free-running token top-1: 0.369 · Exact sequence match: 7.4% |
-| **[DeMemte](https://github.com/nakato156/Dememte)** | Episodic retrieval at the classifier logits can improve recognition under distribution shift, with temperature scaling controlling calibration | Flowers-102 corrupt accuracy: 50.3% → 53.2%; ECE: 0.091 → 0.046 with retrieval + temperature scaling |
+| **[Imitator-E1](https://github.com/nakato156/Imitator-E1)** | An ST-GCN and RoPE Transformer with token queries can predict Gemma token IDs from sign keypoints | Token top-1: 0.901 with oracle segmentation → 0.369 with predicted segmentation · Exact sequence match: 7.4% |
+| **[DeMemte](https://github.com/nakato156/Dememte)** | Episodic retrieval at the classifier logits can improve recognition under distribution shift, with temperature scaling controlling calibration | Flowers-102 corrupt accuracy: 50.3% → 53.2%; ECE: 0.091 → 0.046 with retrieval + temperature scaling (vs. the frozen model; fine-tuning with augmentation reaches 57.8%) |
 | **[RAMEM](https://github.com/nakato156/ramem)** | Hybrid retrieval of past conversations gives a local Gemma chat access to conversational memory | SQLite storage · Hybrid retrieval · Source citations · GGUF and Transformers backends |
 
 </details>

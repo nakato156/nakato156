@@ -31,4 +31,5 @@ export interface Publication {
   venue: string;
   year: string;
   draft?: boolean;
+  url?: string;
 }

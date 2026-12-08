@@ -61,7 +61,7 @@ BiSignRetrieval learns motion and Spanish text representations for cosine-ranked
 </td>
 <td width="40%" align="center">
 
-[Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/Sign-Language-Retrival/tree/revision-six-critical-observations)
+[Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/BiSignRetrieval)
 
 </td>
 </tr>
@@ -76,7 +76,7 @@ BiSignRetrieval learns motion and Spanish text representations for cosine-ranked
 <tr>
 <td width="50%" valign="top" align="center">
 
-### [Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/Sign-Language-Retrival/tree/revision-six-critical-observations)
+### [Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/BiSignRetrieval)
 
 Motion embeddings and Spanish text for sign language lookup.
 
@@ -114,7 +114,7 @@ Motion embeddings and Spanish text for sign language lookup.
 
 | Project | Hypothesis | Key Results |
 |---|---|---|
-| **[Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/Sign-Language-Retrival/tree/revision-six-critical-observations)** | Learned motion embeddings support cosine-ranked sign lookup under separate signer and text generalization protocols | Earlier LSA64 run: Top-5 77.8% · Top-10 88.0%; current signer-independent SupCon: Success@1 87.60 ± 1.71% over 3 seeds |
+| **[Learning Motion-Based Embeddings for Sign Language Retrieval](https://github.com/nakato156/BiSignRetrieval)** | Learned motion embeddings support cosine-ranked sign lookup under separate signer and text generalization protocols | LSA64, unseen signers: Success@1 87.60 ± 1.71% · Success@5 94.95 ± 0.09% (3 seeds) |
 | **[Imitator-E1](https://github.com/nakato156/Imitator-E1)** | An ST-GCN and RoPE Transformer with token queries can predict Gemma token IDs from sign keypoints | Free-running token top-1: 0.369 · Exact sequence match: 7.4% |
 | **[DeMemte](https://github.com/nakato156/Dememte)** | Episodic retrieval at the classifier logits can improve recognition under distribution shift, with temperature scaling controlling calibration | Flowers-102 corrupt accuracy: 50.3% → 53.2%; ECE: 0.091 → 0.046 with retrieval + temperature scaling |
 | **[RAMEM](https://github.com/nakato156/ramem)** | Hybrid retrieval of past conversations gives a local Gemma chat access to conversational memory | SQLite storage · Hybrid retrieval · Source citations · GGUF and Transformers backends |

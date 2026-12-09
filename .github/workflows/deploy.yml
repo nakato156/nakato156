@@ -22,6 +22,9 @@ jobs:
         uses: actions/checkout@v5
       - name: Install, build, and upload your site
         uses: withastro/action@v5
+        with:
+          node-version: 24
+          package-manager: pnpm@10.33.2  # match local pnpm; pnpm@latest fails on ignored build scripts
         # with:
           # path: . # The root location of your Astro project inside the repository. (optional)
           # node-version: 24 # The specific version of Node that should be used to build your site. Defaults to 22. (optional)

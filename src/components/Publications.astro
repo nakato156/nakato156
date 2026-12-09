@@ -1,7 +1,7 @@
 ---
 import type { Publication } from "../types";
 
-const publications: Publication[] = [
+const defaultPublications: Publication[] = [
 {
     id: '1',
     title: 'Learning Motion-Based Embeddings for Sign Language Retrieval.',
@@ -17,10 +17,18 @@ const publications: Publication[] = [
     url: 'https://doi.org/10.1007/978-3-032-20322-9_23',
   }
 ];
+
+// Reused by Talks.astro for the talks list.
+const {
+  id = 'publications',
+  heading = 'Selected Publications',
+  items: publications = defaultPublications,
+  icon = 'picture_as_pdf',
+} = Astro.props as { id?: string; heading?: string; items?: Publication[]; icon?: string };
 ---
-<section id="publications" class="scroll-mt-32">
+<section id={id} class="scroll-mt-32">
   <div class="flex items-center gap-4 mb-12">
-    <h2 class="text-sm font-bold uppercase tracking-[0.2em] text-slate-400 shrink-0">Selected Publications</h2>
+    <h2 class="text-sm font-bold uppercase tracking-[0.2em] text-slate-400 shrink-0">{heading}</h2>
     <div class="h-[1px] flex-grow bg-slate-200 dark:bg-slate-800"></div>
   </div>
 
@@ -36,7 +44,7 @@ const publications: Publication[] = [
           </p>
         </div>
         <div class="flex items-center gap-2">
-          <span class="material-symbols-outlined text-slate-400 dark:text-slate-600 group-hover:text-primary transition-colors">picture_as_pdf</span>
+          <span class="material-symbols-outlined text-slate-400 dark:text-slate-600 group-hover:text-primary transition-colors">{icon}</span>
         </div>
       </div>
     ))}

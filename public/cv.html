@@ -329,7 +329,7 @@
   </div>
   <div class="contact-block">
     Lima, Perú &nbsp;·&nbsp;<br>
-    <a href="mailto:nakatos.research@outlook.com">nakatos.research@outlook.com</a><br>
+    <a href="mailto:u202218075@upc.edu.pe">u202218075@upc.edu.pe</a><br>
     <a href="https://nakato156.github.io/nakato156" target="_blank">nakato156.github.io/nakato156</a><br>
     <a href="https://github.com/nakato156" target="_blank">github.com/nakato156</a><br>
     <a href="https://percep3.com" target="_blank">percep3.com</a> &nbsp;·&nbsp;
@@ -406,6 +406,7 @@
   <div class="side-section">
     <span class="side-label">Conferences</span>
     <div class="side-value">
+      ICAI 2026 (Talk)<br>
       SimBIG 2025 (Talk)<br>
       WAIMLAP / PUCP (Talk)<br>
       SALA AI LATAM 2026<br>
@@ -454,18 +455,18 @@
         Proposed a <strong>gloss-free multimodal architecture</strong> aligning 2D skeletal keypoint sequences with
         a pretrained LLM (LLaMA) embedding space using cross-attention with learnable token queries,
         rotary positional embeddings, and a lightweight conv-transformer encoder.
-        Stable cross-linguistic alignment achieved: validation loss ≈ 8.0×10⁻⁴ under 5-fold CV.
+        Validation loss ≈ 8.0×10⁻⁴ under 5-fold intra-signer CV on isolated signs (LSA64, LSP). DOI: 10.1007/978-3-032-20322-9_23.
       </div>
     </div>
 
     <div class="pub-entry">
       <div class="pub-title">Learning Motion-Based Embeddings for Sign Language Retrieval</div>
-      <div class="pub-venue"><span class="pub-badge">IN PREP</span> Manuscript · Submission planned 2026</div>
+      <div class="pub-venue"><span class="pub-badge">UNDER REVIEW</span> Manuscript · 2026 · <em>github.com/nakato156/BiSignRetrieval</em></div>
       <div class="pub-details">
         Velasquez Borasino, C.<br>
-        Transformer-based embedding model for similarity retrieval in the official Peruvian Sign Language (LSP)
-        digital dictionary. Replaces label-based search with cosine similarity over learned motion embeddings
-        (DTW weak supervision + Triplet Loss). <strong>Top-5: 77.8% · Top-10: 88.0%</strong> on LSA64.
+        Retrieval-based reformulation of sign-language dictionary search, motivated by the PUCP LSP–Spanish
+        dictionary: sign motion and Spanish text share an embedding space (keypoint Transformer + supervised
+        contrastive learning). <strong>Success@1 87.6 ± 1.7% · Success@5 95.0%</strong> on LSA64 with unseen signers (3 seeds).
       </div>
     </div>
   </section>
@@ -515,8 +516,7 @@
       </div>
       <div class="entry-org">Matsuo-Iwasawa Lab · University of Tokyo (Remote)</div>
       <div class="entry-body"><ul>
-        <li>Applying data science and ML methods to real-world datasets within the Global Consumer Intelligence program.</li>
-        <li>Data preprocessing, model evaluation, and pipeline engineering in an international research environment.</li>
+        <li>Data science and ML on real-world datasets: preprocessing, model evaluation and pipeline engineering.</li>
       </ul></div>
     </div>
   </section>
@@ -532,9 +532,20 @@
       </div>
       <div class="entry-org">Presented at SALA Summit of AI LATAM 2026 · <em>github.com/nakato156</em></div>
       <div class="entry-body"><ul>
-        <li>Discrete latent memory architecture: spatial VQ-VAE integrated with self-attention over frozen CNN features.</li>
-        <li>Adaptive gating driven by quantization discrepancy; demonstrates VQ as structural feature regularizer.</li>
-        <li>Pareto improvements on clean vs. corrupted accuracy (Flowers-102, p=0.70 corruption rate).</li>
+        <li>Vector-quantized self-attention (VQSA) over frozen CNN features, plus a retrieval memory that votes at the logits without updating parameters.</li>
+        <li>Improves corrupted/shifted accuracy in 4 of 5 domains (Flowers-102-C 50.3% → 53.2%, ImageNet-C, ImageNet-R, CIFAR-100-C) vs. the frozen model.</li>
+        <li>Temperature scaling restores calibration (Flowers-102-C ECE 0.091 → 0.046).</li>
+      </ul></div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div class="entry-title">RAMEM — Local Conversational Memory for Gemma</div>
+        <div class="entry-date">2026</div>
+      </div>
+      <div class="entry-org"><em>github.com/nakato156/ramem</em></div>
+      <div class="entry-body"><ul>
+        <li>Hybrid retrieval over past conversations with source citations for a local Gemma chat; GGUF and Transformers backends.</li>
       </ul></div>
     </div>
 
@@ -544,8 +555,7 @@
         <div class="entry-date">2024</div>
       </div>
       <div class="entry-body"><ul>
-        <li>PPO-based RLHF pipeline with reward model over fine-grained emotional categories from a BERT classifier.</li>
-        <li>GPT-2 adapted to generate supportive, sentiment-aware responses under reward guidance.</li>
+        <li>PPO-based RLHF with a reward model over fine-grained emotions; GPT-2 adapted to generate supportive responses.</li>
       </ul></div>
     </div>
 
@@ -555,8 +565,7 @@
         <div class="entry-date">2025</div>
       </div>
       <div class="entry-body"><ul>
-        <li>Steering vectors derived from hidden-state activations injected across LLaMA 3.1 layers without parameter updates.</li>
-        <li>Published interactive Colab demo; demonstrates interpretable, parameter-free alignment techniques.</li>
+        <li>Steering vectors injected across LLaMA 3.1 layers to control behavior without parameter updates; public Colab demo.</li>
       </ul></div>
     </div>
   </section>
@@ -583,9 +592,9 @@
       </div>
       <div class="entry-org">Superintendencia de Banca, Seguros y AFP (SBS) · Lima</div>
       <div class="entry-body"><ul>
-        <li>Developed and deployed local AI systems for internal automation, NLP interaction, and social media monitoring.</li>
-        <li>Led on-premise fine-tuning experiments for small language models; evaluated technical feasibility for institutional deployment.</li>
-        <li>Designed PowerAutomate workflows for consolidation of financial entity reports.</li>
+        <li>Deployed local AI systems for internal automation, NLP interaction and social media monitoring.</li>
+        <li>Led on-premise fine-tuning of small language models and assessed feasibility for institutional deployment.</li>
+        <li>Designed Power Automate workflows to consolidate financial entity reports.</li>
       </ul></div>
     </div>
   </section>

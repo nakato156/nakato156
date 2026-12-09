@@ -1,0 +1,29 @@
+---
+import Publications from './Publications.astro';
+import type { Publication } from '../types';
+
+const talks: Publication[] = [
+  {
+    id: 't1',
+    title: '¿Están los modelos alineados con la percepción humana?',
+    venue: 'ICAI',
+    year: '2026',
+    url: 'https://nakato156.github.io/charlas/ICAI/',
+  },
+  {
+    id: 't2',
+    title: 'Learning Motion-Based Embeddings for Sign Language Retrieval',
+    venue: 'WAIMLAp 2026 · PUCP',
+    year: '2026',
+    url: 'https://nakato156.github.io/charlas/WAIMLAp/',
+  },
+  {
+    id: 't3',
+    title: 'Imitator: Multimodal Sign Language Model',
+    venue: 'SIMBig 2025',
+    year: '2025',
+    url: 'https://doi.org/10.1007/978-3-032-20322-9_23',
+  },
+];
+---
+<Publications id="talks" heading="Talks" items={talks} icon="slideshow" />

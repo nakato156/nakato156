@@ -45,7 +45,7 @@ Follow-up: **[Imitator-E1](https://github.com/nakato156/Imitator-E1)** predicts 
 </td>
 <td width="40%" align="center">
 
-[![Imitator Repo](https://github-readme-stats.vercel.app/api/pin/?username=Percep3&repo=Imitator-waimlap&theme=github_dark&hide_border=true&title_color=6E9EFF&icon_color=6E9EFF)](https://github.com/Percep3/Imitator-waimlap)
+[![Imitator Repo](https://github-readme-stats.vercel.app/api/pin/?username=Percep3&repo=Imitator&theme=github_dark&hide_border=true&title_color=6E9EFF&icon_color=6E9EFF)](https://github.com/Percep3/Imitator)
 
 </td>
 </tr>

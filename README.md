@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=6E9EFF&center=true&vCenter=true&width=700&lines=Nakato156;Student+Researcher+%40+UPC+Lima;Multimodal+Representation+Learning;Sign+Language+Understanding;LLM+Latent+Space+Alignment" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=6E9EFF&center=true&vCenter=true&width=700&lines=Nakato156;Research+Scientist;Multimodal+Representation+Learning;Sign+Language+Understanding;LLM+Latent+Space+Alignment" alt="Typing SVG" />
 
 <br/>
 
@@ -21,7 +21,7 @@
 
 ---
 
-> I am a student researcher at **UPC Lima** working on **multimodal representation alignment** in low-resource and accessibility-oriented settings. Seeking **Research Engineer / Research Intern** roles on a track toward a PhD.
+> I am a **Research Scientist** based in Lima (B.S. Computer Science, **UPC**) working on **multimodal representation alignment** in low-resource and accessibility-oriented settings. Seeking **Research Engineer / Research Intern** roles on a track toward a PhD.
 
 ---
 

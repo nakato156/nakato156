@@ -3,6 +3,14 @@ import type { Project } from "../types";
 
 const projects: Project[] = [
   {
+    id: '0',
+    title: 'BiSignRetrieval',
+    description:
+      'Retrieval-based sign-language dictionary search: motion and Spanish text share an embedding space. 87.6% Success@1 on LSA64 with unseen signers (3 seeds).',
+    tags: ['PYTORCH', 'CONTRASTIVE LEARNING', 'SIGN LANGUAGE'],
+    url: 'https://github.com/nakato156/BiSignRetrieval',
+  },
+  {
     id: '1',
     title: 'Imitator',
     description:
@@ -10,6 +18,14 @@ const projects: Project[] = [
     tags: ['PYTORCH', 'GEMMA', 'TRANSFORMERS', 'SIGN LANGUAGE' ],
     url: 'https://github.com/nakato156/Imitator-E1',
 
+  },
+  {
+    id: '1b',
+    title: 'RAMEM',
+    description:
+      'Local conversational memory for a Gemma chat: hybrid retrieval over past conversations with source citations; GGUF and Transformers backends.',
+    tags: ['LLM', 'RAG', 'GEMMA'],
+    url: 'https://github.com/nakato156/ramem',
   },
   {
     id: '2',
@@ -35,9 +51,9 @@ const projects: Project[] = [
     <div class="h-[1px] flex-grow bg-slate-200 dark:bg-slate-800"></div>
   </div>
 
-  <div class="grid md:grid-cols-2 gap-8">
+  <div class="grid md:grid-cols-2 auto-rows-fr gap-8">
     {projects.map((project) => (
-      <div class="glass p-8 rounded-2xl group border border-slate-200/50 dark:border-slate-800/50 hover:border-primary/50 transition-all duration-300 relative overflow-hidden">
+      <div class="glass p-8 rounded-2xl group flex flex-col h-full border border-slate-200/50 dark:border-slate-800/50 hover:border-primary/50 transition-all duration-300 relative overflow-hidden">
         <div class="absolute -right-4 -top-4 w-32 h-32 bg-primary/5 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
 
         <div class="flex justify-between items-start mb-6">
@@ -51,7 +67,7 @@ const projects: Project[] = [
           {project.description}
         </p>
 
-        <div class="flex flex-wrap gap-2 mb-10">
+        <div class="flex flex-wrap gap-2 mb-10 mt-auto">
           {project.tags.map((tag) => (
             <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800/50 text-[10px] font-mono font-bold rounded-full uppercase tracking-wider text-slate-500 dark:text-slate-400">
               {tag}
